@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual env
+/backend/venv/
+
+# Testing
+/backend/.pytest_cache
+/backend/tests
+
+# Environment variables
+.env
+
+# Claude
+/.claude
+CLAUDE.md
+
+# Project notes
+project.md
+
+# Node
+node_modules/
+
+# Build
+dist/
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
